@@ -1,0 +1,17 @@
+Create a 2x3 sprite sheet with exactly 6 equal cells for a blue-robed mage cast animation.
+
+Subject: a fantasy mage in a deep blue robe, hood or high collar, simple staff held close to the body, small glowing magic focus near the hands. 3/4 battle view, full body visible, readable game sprite silhouette.
+
+Animation frames, read left-to-right across the first row, then left-to-right across the second row:
+1. ready stance, staff close, calm posture;
+2. gathering energy between the hands, small blue glow;
+3. stronger energy gather, robe and sleeves lift slightly, glow brighter;
+4. release begins, compact magic light moves forward but stays near the body;
+5. release peak, brightest compact blue magic burst tightly attached to the hands/staff;
+6. settle pose, glow fading, body returning to ready stance.
+
+Style: polished 2D game sprite with pixel-art readability, crisp silhouette, saturated blue robe, stable character identity across all frames.
+
+Containment and consistency rules: exactly 2 rows and 3 columns, no borders, no grid lines, no labels. Same mage identity, same scale, same bounding box in every cell. Keep the body centered in each cell, full body inside the central safe area, stable feet/bottom anchor line, generous magenta margin on all four sides. No robe, staff, sleeve, glow, spark, or magic effect may cross any cell edge. Magic effects must remain compact and tightly grouped near the hands or staff.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

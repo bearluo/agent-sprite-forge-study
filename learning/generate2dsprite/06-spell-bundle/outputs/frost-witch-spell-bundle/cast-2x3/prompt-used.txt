@@ -1,0 +1,15 @@
+Create a 2x3 sprite sheet with exactly 6 equal cells for an ice-frost witch casting animation.
+
+Subject: a fantasy frost witch caster, clean pixel fantasy game sprite style, 3/4 battle view, full body visible, slim silhouette, deep blue robe with white fur trim, pale hair, small crystal staff, calm focused face, icy cyan magic accents. Same character identity in every frame.
+
+Animation frames, read left-to-right across rows:
+1. ready stance, staff held close, robe still;
+2. raises staff slightly, small icy glow gathers at the staff tip;
+3. stronger gather, cold aura tight around hands and staff, robe edge lifts subtly;
+4. release start, staff points forward, compact swirl of frost near the staff tip;
+5. release peak, brightest cyan-white magic flash kept close to the staff and body;
+6. settle pose, glow fading, character returns toward ready stance for a clean loop.
+
+Containment and consistency rules: exactly 2 rows and 3 columns, no borders, no grid lines, no labels. Same witch identity, same scale, same bounding box in every cell. Keep the body centered in each cell, full body inside the central safe area, stable feet/bottom anchor line, generous magenta margin on all four sides. No staff tip, hair, robe, frost swirl, spark, aura, or glow may cross any cell edge. Magic effects must stay compact and attached near the body or staff.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

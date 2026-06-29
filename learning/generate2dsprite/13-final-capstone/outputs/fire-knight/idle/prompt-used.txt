@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view fire knight hero idle body animation.
+
+Subject identity: the same side-view fantasy fire knight hero in every cell, clean pixel fantasy style for a 2D action game. Full body visible. Dark charcoal plate armor with red-orange heated edges, glowing ember chest core, compact horned knight helmet with a small controlled flame plume, short dark red scarf or cape strip, armored boots, and a short flame-forged sword held close to the body. Athletic heroic proportions, readable silhouette, battle-ready stance.
+
+Animation frames:
+1. neutral guarded idle stance, sword held low and close, flame plume steady;
+2. slight breathing dip, shoulders lower a little, chest ember dims slightly;
+3. subtle rise, chest core glows brighter, helmet flame plume lifts slightly;
+4. returns toward neutral for a seamless loop, scarf settles.
+
+Style: clean pixel fantasy side-view hero sprite, polished 2D game sprite, crisp readable silhouette, controlled red-orange fire accents, stable character identity across all frames.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same character identity, same body height, same body scale, same bounding box, same feet/bottom anchor line in every cell. Keep the full body centered in each cell inside the central safe area, with generous magenta margin on all four sides. Sword and flame plume must stay close to the body. No detached slash arc, no projectile, no impact burst, no large dust, no wide weapon trail. No limb, weapon, cape, flame, glow, or effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

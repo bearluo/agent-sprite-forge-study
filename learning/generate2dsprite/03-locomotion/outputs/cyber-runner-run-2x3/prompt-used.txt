@@ -1,0 +1,17 @@
+Create a 2x3 sprite sheet with exactly 6 equal cells for a side-view cyber runner run animation.
+
+Subject: a sleek cyberpunk runner, side-view facing right, athletic compact body, short jacket, neon cyan accents kept close to the clothing, running shoes, readable game character silhouette. Pixel-art game sprite style, crisp dark outlines, stable character identity.
+
+Animation frames, read left-to-right across the first row, then left-to-right across the second row:
+1. forward lean, front foot contact;
+2. push-off, rear leg extending;
+3. airborne passing pose, knees tucked;
+4. opposite foot contact, arms counter-swing;
+5. strong push-off, body low and fast;
+6. recovery passing pose returning smoothly to frame 1.
+
+Motion rules: clear speed feeling through pose and lean, but no long motion trails, no dust clouds, no detached speed lines, no large glowing afterimages.
+
+Containment and consistency rules: exactly 2 rows and 3 columns, no borders, no grid lines, no labels. Same runner identity, same scale, same bounding box in every cell. Keep the feet/bottom baseline stable across contact frames. Keep the body centered in each cell and full body inside the central safe area. Hair, jacket, shoes, limbs, and neon accents must stay inside the cell and must not cross cell edges. Leave generous magenta margin on all four sides.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

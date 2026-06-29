@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view cyber ninja hero attack body animation.
+
+Use the cyber ninja idle and run sheets just shown as the visual identity reference. Preserve the same hero identity: matte black lightweight armor, cyan glowing visor mask, small cyan chest light, short dark scarf kept close, compact neon cyan energy wakizashi, dark boots, athletic slim silhouette, clean pixel-art game sprite style. Only change the close melee attack body pose.
+
+Animation frames:
+1. attack wind-up, feet planted on the same baseline, body crouches slightly, energy wakizashi drawn back close to the body;
+2. compact strike, torso rotates forward, blade swings close to the body without a detached slash arc;
+3. follow-through, blade finishes near the front of the body, body still readable at idle/run scale;
+4. recovery, returns toward ready stance, feet and body height settle back toward idle.
+
+Attack body-only constraints: no large slash arc, no flying sword energy, no projectile, no hit impact, no impact burst, no detached dust, no wide speed streak, no separate FX. The weapon and tiny blade glow must stay close enough that the body bounding box remains near idle/run size. Body height must match the idle and run sheets within a close production scale, with stable feet/bottom anchor line.
+
+Containment rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same character identity, same body scale, same costume markers, same weapon size in every cell. Keep the full body centered in each cell, inside the central safe area with generous magenta margin on all four sides. No limb, blade tip, scarf, hair, glow, or tiny effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

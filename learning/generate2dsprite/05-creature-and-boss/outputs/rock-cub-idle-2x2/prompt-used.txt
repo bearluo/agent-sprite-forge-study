@@ -1,0 +1,13 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a small rock cub creature idle animation.
+
+Subject: a small fantasy rock cub monster, compact stone body, stubby paws, rounded rocky ears, glowing amber eyes, cute but battle-readable creature silhouette. 3/4 battle view, pixel-art game sprite style, crisp dark outlines, stable creature identity.
+
+Animation frames:
+1. neutral idle pose, stone body relaxed, eyes softly glowing;
+2. body gently dips downward, paws brace, eye glow dims slightly;
+3. body rises upward a little, rocky ears lift, eyes glow brighter;
+4. returns toward neutral pose for a seamless loop.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same creature identity, same scale, same bounding box in every cell. Keep the body centered in each cell, full body inside the central safe area, generous magenta margin on all four sides. No rock chip, glow, dust, paw, ear, or tail may cross any cell edge. Any tiny stone chips must stay tightly grouped near the body.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

@@ -1,0 +1,13 @@
+Use the layout guide image just shown as a layout-only reference. Use it only to understand the rows, columns, equal invisible frame slots, centering, spacing, and safe padding. Do not reproduce the guide: no visible boxes, no safe-area rectangles, no center marks, no labels, no borders, no guide background.
+
+Create a 3x3 sprite sheet with exactly 9 equal cells for a large crystal golem boss idle animation.
+
+Subject: a massive fantasy crystal golem boss, hulking stone body, glowing blue-violet crystal core in the chest, jagged crystal shoulders, heavy stone arms, broad legs, ancient guardian silhouette, battle-ready but mostly stationary idle stance. 3/4 battle sprite view, full body visible, strong readable boss silhouette.
+
+Animation frames: a slow boss idle loop across 9 frames, read left-to-right across each row, then continue on the next row: neutral stance, faint crystal pulse, shoulders settle, chest core glows brighter, slight breathing-like stone shift, crystal shards pulse, heavy arms lower slightly, glow fades, return toward neutral for a seamless loop. Motion should be subtle and boss-like, not a walk or attack.
+
+Style: polished 2D game sprite, pixel-art-inspired boss creature, crisp silhouette, readable stone and crystal materials, stable identity across all frames.
+
+Containment and consistency rules: exactly 3 rows and 3 columns, no borders, no grid lines, no labels. Same boss identity, same body scale, same bounding box, same bottom anchor line in every cell. The full golem must fit inside each cell, occupying only about 55% to 65% of each cell, centered in each cell, with generous magenta margin on all four sides. No crystal shard, arm, leg, glow, aura, dust, or effect may cross any cell edge. Keep detached glow tightly near the body.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

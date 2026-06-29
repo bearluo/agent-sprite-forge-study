@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a cyber ninja melee hit impact animation.
+
+Subject: compact cyberpunk hit impact spark effect only, clean pixel-art game FX style, neon cyan and white contact spark with a few blue electric fragments, suitable for melee hit feedback when a cyber ninja slash connects. No character, no weapon, no slash arc, no enemy body, only the contact impact FX.
+
+Animation frames:
+1. contact point, tiny white-cyan spark at the center;
+2. expansion, short electric spark rays burst outward from the contact point;
+3. peak impact, brightest star-shaped cyan-white burst with small blue fragments close to center;
+4. dissipate, rays shrink and fragments fade, clean ending frame.
+
+FX-only constraints: no cyber ninja, no sword, no crescent slash arc, no target body, no large explosion cloud, no smoke plume, no long trail. This should read as a small melee impact feedback effect, not a projectile or slash wave. Detached fragments are allowed only if they remain compact and close to the contact point.
+
+Containment rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same impact identity and same scale family in every cell. Keep the contact burst centered in each cell with generous magenta margin on all four sides. No spark ray, fragment, glow, smoke, or trail may cross any cell edge. No floor plane, no shadow, no UI, no text.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

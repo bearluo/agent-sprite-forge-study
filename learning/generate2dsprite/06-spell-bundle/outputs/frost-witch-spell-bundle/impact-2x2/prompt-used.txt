@@ -1,0 +1,13 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for an ice burst impact animation.
+
+Subject: a magical frost impact burst for the same clean pixel fantasy spell set, cyan-white ice shards, compact circular burst shape, bright cold core, small snowflake fragments close to the center, gameplay-readable hit effect. No caster, no projectile body, no target creature.
+
+Animation frames:
+1. contact spark, small bright icy flash at the center;
+2. expansion, short ice shards push outward in a compact ring;
+3. peak burst, brightest cyan-white core with crisp ice spikes and snowflake fragments, still contained;
+4. fade/collapse, shards dim and shrink inward, particles fading for a clean end.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same impact identity and same visual scale family in every cell. Keep the burst centered in each cell, generous magenta margin on all four sides. No shard, snowflake, sparkle, glow, mist, or aura may cross any cell edge. Effects must remain compact; no long trails, no smoke cloud, no floor splash, no shadow.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

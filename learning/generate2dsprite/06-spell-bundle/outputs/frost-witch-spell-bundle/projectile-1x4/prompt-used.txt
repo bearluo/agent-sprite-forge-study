@@ -1,0 +1,13 @@
+Create a 1x4 sprite sheet with exactly 4 equal cells for a rotating ice crystal projectile loop.
+
+Subject: a magical spinning ice crystal projectile, clean pixel fantasy game sprite style, side-view projectile asset, sharp diamond-like cyan ice shard with a bright white-blue core, small frosty edge highlights, compact readable silhouette. Same projectile identity in every frame.
+
+Animation frames from left to right:
+1. crystal angled slightly upward, inner glow steady;
+2. crystal rotated one quarter turn, highlights shift, tiny frost sparkle close to the shard;
+3. crystal rotated halfway, core glow brighter, same size and center;
+4. crystal rotated three-quarter turn, glow returns toward frame 1 for a seamless loop.
+
+Containment and consistency rules: exactly 1 row and 4 columns, no borders, no grid lines, no labels. Same projectile identity, same scale, same bounding box in every cell. Keep the projectile centered in each cell, generous magenta margin on all four sides. No shard point, sparkle, frost mote, glow, trail, or aura may cross any cell edge. Do not include a long trail, caster, target, explosion, floor, or shadow.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

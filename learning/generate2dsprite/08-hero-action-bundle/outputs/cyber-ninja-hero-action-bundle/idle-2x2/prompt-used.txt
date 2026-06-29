@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view cyber ninja hero idle animation.
+
+Subject: a controllable side-view cyber ninja hero, clean pixel-art game sprite style, full body visible, athletic slim silhouette, matte black lightweight armor, cyan glowing visor mask, small cyan chest light, short dark scarf kept close to the body, one compact neon cyan energy wakizashi held close, dark boots, readable hero silhouette. Same character identity in every frame.
+
+Animation frames:
+1. neutral ready stance, feet planted on the same baseline, blade held close;
+2. subtle breathing dip, scarf and armor lights steady;
+3. slight rise, cyan visor and chest light pulse a little brighter;
+4. return toward neutral stance for a seamless idle loop.
+
+Body consistency rules: body height must be the same in every frame, same character proportions, same costume details, same weapon size, stable feet/bottom anchor line. Keep the sword close to the body. No detached slash arc, no projectile, no impact effect, no dust cloud, no muzzle flash.
+
+Containment rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Keep the full body centered in each cell, inside the central safe area with generous magenta margin on all four sides. No limb, weapon tip, scarf, hair, glow, or tiny effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

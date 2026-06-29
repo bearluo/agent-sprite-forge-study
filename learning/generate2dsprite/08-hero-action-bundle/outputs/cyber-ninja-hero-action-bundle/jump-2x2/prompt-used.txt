@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view cyber ninja hero jump animation.
+
+Use the cyber ninja idle, run, and attack body sheets just shown as the visual identity reference. Preserve the same hero identity: matte black lightweight armor, cyan glowing visor mask, small cyan chest light, short dark scarf kept close, compact neon cyan energy wakizashi, dark boots, athletic slim silhouette, clean pixel-art game sprite style. Only change the jump body pose.
+
+Animation frames:
+1. crouch anticipation, feet planted on the baseline, knees bent, blade close to body;
+2. takeoff, body rising upward, legs extending, scarf trailing close;
+3. airborne apex, knees tucked slightly, body fully visible, same body height scale as idle/run;
+4. landing recovery, feet returning to the same baseline, knees compressing slightly.
+
+Body consistency rules: same character proportions and costume markers as idle/run/attack, same approximate body height scale, stable feet/bottom anchor line in grounded frames 1 and 4, consistent centered body scale across all four cells. Keep the weapon close to the body. No detached slash arc, no projectile, no hit impact, no muzzle flash, no detached dust cloud, no large jump dust, no speed streaks.
+
+Containment rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Keep the full body centered in each cell, inside the central safe area with generous magenta margin on all four sides. No limb, blade tip, scarf, glow, or tiny effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

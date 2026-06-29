@@ -1,0 +1,13 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view small skeleton warrior walk animation.
+
+Subject: a small fantasy skeleton warrior, side-view facing right, compact bony body, small round shield close to torso, short sword kept close to the body, readable enemy sprite silhouette. Pixel-art game sprite style, crisp dark outlines, limited readable colors, stable character identity.
+
+Animation frames:
+1. neutral walking contact pose, front foot planted, sword close;
+2. passing pose, rear foot lifting, body center slightly forward;
+3. opposite contact pose, other foot planted, shield still close;
+4. recovery/passing pose returning smoothly to frame 1.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same skeleton identity, same scale, same bounding box in every cell. Keep the feet/bottom anchor line stable across all frames. Keep the body centered in each cell and full body inside the central safe area. Sword, shield, bones, and any motion accents must stay inside the cell and must not cross cell edges. Leave generous magenta margin on all four sides.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

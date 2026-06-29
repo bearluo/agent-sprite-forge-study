@@ -1,0 +1,13 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a small poison mushroom creature combat animation.
+
+Subject: a small fantasy poison mushroom monster, squat cap with purple spots, angry little eyes, tiny feet, green toxic underside, readable enemy sprite silhouette. 3/4 battle view, pixel-art game sprite style, crisp dark outlines, stable creature identity.
+
+Cell layout:
+Top-left: attack wind-up, mushroom leans back, cap tenses, small toxic glow gathers near mouth/underside.
+Top-right: attack release, mushroom lunges forward and releases a compact green poison puff close to the body.
+Bottom-left: hurt impact, mushroom recoils, eyes squeezed, cap dents slightly, small compact hit spark close to body.
+Bottom-right: recovery pose, mushroom returns toward neutral, cap settles, toxic glow fades.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same mushroom identity, same scale, same bounding box in every cell. Keep the body centered in each cell, full body inside the central safe area, generous magenta margin on all four sides. Poison puff, hit spark, cap, feet, and any particles must remain compact and must not cross any cell edge. Do not include long trails or large detached clouds.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

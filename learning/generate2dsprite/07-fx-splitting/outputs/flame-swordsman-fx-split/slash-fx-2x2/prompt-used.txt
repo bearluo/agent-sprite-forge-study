@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view flame arc slash FX animation.
+
+Subject: a detached melee slash effect only, no character and no weapon handle. Orange-red flame crescent arc, clean pixel fantasy game FX style, suitable for layering in front of a side-view swordsman attack. Bright yellow-white hot core, orange body, red ember edge, crisp readable crescent silhouette.
+
+Animation frames:
+1. slash ignition, small curved flame edge begins to appear;
+2. expansion, crescent arc grows wider and brighter, clear forward swing direction;
+3. peak slash, strongest orange-red flame arc with a hot bright core, compact embers close to the arc;
+4. fade, arc thins and breaks into small embers, ready to disappear.
+
+FX-only constraints: no swordsman, no body, no sword hilt, no target enemy, no impact spark, no projectile trail. The effect should be centered in each cell but visually biased as a forward melee arc, suitable for runtime placement in front of the character. Detached embers are allowed only if they stay tightly grouped near the arc.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same slash FX identity and same scale family in every cell. Keep the arc centered within each cell with generous magenta margin on all four sides. No flame tip, ember, glow, smoke, or trail may cross any cell edge. Do not include a floor plane, shadow, UI, or text.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

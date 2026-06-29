@@ -1,0 +1,18 @@
+Create a 3x3 sprite sheet with exactly 9 equal cells for a large bronze mechanism dragon Boss idle animation.
+
+Subject: a large ancient bronze mechanical dragon boss, 3/4 battle view, ancient ruin style, segmented bronze armor plates, compact folded wings, short controlled tail curl, blue energy lines glowing through the joints and chest core, imposing boss silhouette. Pixel-art game boss sprite style, crisp dark outlines, stable identity across all frames.
+
+Animation frames, read left-to-right across rows:
+1. neutral stance, folded wings, blue core low glow;
+2. chest core pulses slightly brighter;
+3. head lifts a little, energy lines brighten;
+4. wings flex subtly but remain folded close;
+5. strongest idle accent, blue energy core and joint lines glow at peak;
+6. tail shifts slightly inward, armor plates settle;
+7. head lowers back toward neutral;
+8. glow fades slightly, body returns to resting weight;
+9. neutral loop return, ready to connect back to frame 1.
+
+Containment and consistency rules: exactly 3 rows and 3 columns, no borders, no grid lines, no labels. Same boss identity, same scale, same bounding box in every cell. The boss should occupy only about 55% to 65% of each cell, with generous solid magenta padding on all four sides. Keep the body centered in every cell. No wing tip, horn, tail, claw, blue energy line, glow, spark, or aura may cross or touch a cell edge. Keep all effects attached and compact.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

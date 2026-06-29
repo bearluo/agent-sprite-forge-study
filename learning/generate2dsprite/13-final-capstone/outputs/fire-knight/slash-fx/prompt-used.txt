@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a standalone fire slash FX animation.
+
+Subject: fiery sword slash visual effect only, no character body. A clean crescent-shaped red-orange flame slash arc for a side-view 2D action game, designed to layer in front of a fire knight attack. Bright ember core, orange outer flame edge, small sparks tightly grouped near the arc, strong readable crescent silhouette.
+
+Animation frames:
+1. slash ignition, compact crescent begins forming;
+2. slash expands to a bright forward arc, strongest shape;
+3. arc stretches and starts breaking into ember streaks;
+4. fade-out, smaller flame fragments collapse for a complete one-shot effect.
+
+Style: clean pixel fantasy 2D game FX, crisp silhouette, vibrant red-orange fire colors, readable alpha-ready effect shape.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. FX only, no knight, no weapon handle, no enemy, no background object. Keep the slash centered in each cell with generous magenta margin on all four sides. Detached sparks, if present, must stay tightly grouped near the slash arc. No flame, spark, smoke, glow, or trail may cross any cell edge. Similar slash scale across frames except natural expansion and fade.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

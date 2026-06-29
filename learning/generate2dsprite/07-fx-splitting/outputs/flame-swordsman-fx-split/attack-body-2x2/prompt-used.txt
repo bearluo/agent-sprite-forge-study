@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view flame swordsman attack body animation.
+
+Subject: a controllable side-view flame swordsman hero, clean pixel fantasy game sprite style, full body visible, athletic stance, red-black armor, short dark cape kept close to the body, flaming sword held in hand, determined face, readable hero silhouette. Body-only attack sheet: include only the character body and the close melee weapon motion.
+
+Animation frames:
+1. attack wind-up, feet planted, sword drawn back close to the body;
+2. strike, body rotates forward, sword swings through a compact close arc without detached effects;
+3. follow-through, sword finishes near the front of the body, stance still grounded;
+4. recovery, returns toward ready stance, body scale and foot line preserved.
+
+Body-only constraints: no detached slash arc, no wide sword trail, no fire wave, no projectile, no muzzle flash, no impact burst, no hit spark, no large dust cloud. The sword and any tiny flame on the blade must remain close enough that the character body bounding box stays near idle/run size. Body height and feet/bottom anchor must be consistent in all frames and suitable for sharing with idle and run animations.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same character identity, same body scale, same bounding box in every cell. Keep the body centered in each cell, full body inside the central safe area, stable feet/bottom anchor line, generous magenta margin on all four sides. No limb, sword tip, cape, hair, flame detail, or dust may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

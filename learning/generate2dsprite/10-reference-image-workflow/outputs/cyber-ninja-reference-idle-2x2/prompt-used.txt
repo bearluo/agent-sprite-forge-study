@@ -1,0 +1,15 @@
+Use the image just shown as the visual reference. Create a 2x2 sprite sheet with exactly 4 equal cells for the same cyber ninja hero idle animation.
+
+Reference preservation rules: preserve the same character identity from the reference image: side-view cyber ninja silhouette, black tactical armor, cyan glowing visor, cyan chest core, cyan energy katana, compact helmet shape, swept dark hair or head silhouette, short dark scarf, segmented shoulder and knee armor, slim athletic proportions, and the same pixel-art-inspired game sprite material language. Only change the idle animation pose; do not redesign the character, costume, palette, face/visor, weapon, or armor markings.
+
+Animation frames:
+1. neutral guarded idle stance, sword held low and close to the body;
+2. slight breathing dip, shoulders lower a little, visor glow steady;
+3. subtle rise, scarf and hair lift slightly, chest core glow a bit brighter;
+4. returns toward neutral for a seamless loop.
+
+Style: polished 2D game sprite, pixel-art-inspired side-view hero sprite, crisp silhouette, readable black armor shapes, cyan glow accents, stable identity across all frames.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same character identity, same body height, same body scale, same bounding box, same feet/bottom anchor line in every cell. Keep the full body centered in each cell inside the central safe area, with generous magenta margin on all four sides. The sword must stay close to the body and must not become a large slash effect. No detached dust, no slash arcs, no projectiles, no hit impact. No limb, weapon, scarf, hair, glow, or effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

@@ -1,0 +1,15 @@
+Create a 4x4 sprite sheet with exactly 16 equal cells for a top-down RPG player walk sheet.
+
+Character: a Sengoku fire swordsman hero, red and black color scheme, short cloak, waist-mounted katana, compact heroic silhouette, 16-bit RPG pixel art style, crisp dark outlines, readable overworld character design. Same character identity in all 16 cells.
+
+Grid and direction rules:
+Row 1: walking down, 4-frame loop: neutral, left foot forward, neutral again, right foot forward.
+Row 2: walking left, 4-frame loop: neutral, left foot forward, neutral again, right foot forward.
+Row 3: walking right, 4-frame loop: neutral, left foot forward, neutral again, right foot forward.
+Row 4: walking up, 4-frame loop: neutral, left foot forward, neutral again, right foot forward.
+
+View and animation: top-down RPG overworld view, 3/4 from slightly above. Feet/bottom anchor should remain stable within each row. Character proportions, head size, cloak, sword position, red-black palette, and silhouette should stay consistent across every direction and frame.
+
+Containment and consistency rules: exactly 4 rows and 4 columns, no borders, no grid lines, no labels, no text. Every cell must have the same size. Keep each frame centered inside its cell with generous padding. No cloak, sword, hair, flame accent, or limb may cross a cell edge. Do not mix in attack, idle, cast, or other actions; this sheet is only four-direction walking.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No UI, no watermark.

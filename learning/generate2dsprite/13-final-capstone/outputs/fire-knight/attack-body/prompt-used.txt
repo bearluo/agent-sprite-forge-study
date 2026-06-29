@@ -1,0 +1,17 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a side-view fire knight hero attack body animation.
+
+Subject identity: the same side-view fantasy fire knight hero from the idle and run sheets, clean pixel fantasy style for a 2D action game. Full body visible. Dark charcoal plate armor with red-orange heated edges, glowing ember chest core, compact horned knight helmet with a small controlled flame plume, short dark red scarf or cape strip, armored boots, and a short flame-forged sword. Athletic heroic proportions, readable silhouette, same body height as idle and run.
+
+Animation frames:
+1. wind-up, knight shifts weight back, sword raised close to the body;
+2. strike, compact forward slash body pose, weapon still close enough to keep the body bounding box similar to idle;
+3. follow-through, torso turns slightly, sword close to the silhouette;
+4. recovery back toward guarded stance.
+
+Style: clean pixel fantasy side-view hero sprite, polished 2D game sprite, crisp readable silhouette, controlled red-orange fire accents, stable character identity across all frames.
+
+Strict body-only attack rules: this is the attack body sheet only. Do not include a large slash arc, no flying sword energy, no projectile, no hit impact, no explosion, no large dust cloud, no detached dust, no wide weapon trail, no screen-space attack effect. The sword can glow, but the glow must stay close to the blade and body.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. Same character identity, same body height as idle and run, same body scale, same bounding box, stable feet/bottom anchor line in every cell. Keep the full body centered in each cell inside the central safe area, with generous magenta margin on all four sides. No limb, weapon, cape, flame, glow, or effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

@@ -1,0 +1,15 @@
+Create a 2x2 sprite sheet with exactly 4 equal cells for a standalone fire hit impact spark animation.
+
+Subject: compact fiery hit impact spark visual effect only, no character body. A small red-orange impact burst for a side-view 2D action game, designed to play at the enemy hit point after a fire knight slash. Bright yellow-white contact core, orange sparks, tiny ember fragments, crisp readable burst silhouette.
+
+Animation frames:
+1. contact ignition, small bright spark at the hit point;
+2. expansion, sharp starburst and orange ember sparks;
+3. peak impact, strongest compact flame burst with short radial sparks;
+4. fade-out, embers shrink and dissolve for a complete one-shot effect.
+
+Style: clean pixel fantasy 2D game FX, crisp silhouette, vibrant fire colors, compact readable impact effect.
+
+Containment and consistency rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels. FX only, no knight, no enemy, no weapon, no background object. Keep the impact centered in each cell with generous magenta margin on all four sides. Detached sparks must stay tightly grouped near the impact center. No spark, flame, smoke, glow, or fragment may cross any cell edge. Similar effect scale across frames except natural expansion and fade.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

@@ -1,0 +1,15 @@
+Use the image just shown as the visual reference. Create a 2x2 sprite sheet with exactly 4 equal cells for a cyber ninja hero evolution concept, showing four stages of the same character lineage.
+
+Reference preservation rules: preserve the recognizable lineage markers from the reference image: side-view cyber ninja silhouette family, black tactical armor base, cyan glowing visor shape, cyan chest energy core, cyan energy katana, compact helmet profile, swept dark hair or head silhouette, short dark scarf, slim athletic body proportions, segmented shoulder and knee armor, and pixel-art-inspired game sprite material language. Each stage may become stronger, more armored, and more complex, but it must clearly read as the same cyber ninja evolving, not four different characters.
+
+Evolution stages:
+1. base cyber ninja close to the reference, compact black armor and cyan visor;
+2. upgraded operative, slightly stronger shoulder armor, brighter chest core, cleaner scarf shape;
+3. elite cyber ninja, reinforced armor plates, more intense cyan energy lines, sharper katana glow;
+4. final awakened cyber ninja, strongest silhouette, controlled cyan energy accents, heroic armor upgrade, still same head/visor/scarf identity.
+
+Style: polished 2D game sprite, pixel-art-inspired side-view character concept sheet, crisp silhouette, readable black armor shapes, cyan glow accents, stable identity lineage across all cells.
+
+Containment and layout rules: exactly 2 rows and 2 columns, no borders, no grid lines, no labels, no text. One complete full-body character per cell. Keep each stage centered in its cell, full body visible, generous magenta margin on all four sides. Similar standing side-view pose and similar feet/bottom anchor line in all cells. Avoid large detached effects, no slash arcs, no projectiles, no hit impacts, no smoke clouds. No limb, weapon, scarf, hair, glow, or effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No UI, no watermark.

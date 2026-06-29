@@ -1,0 +1,17 @@
+Create a 2x3 sprite sheet with exactly 6 equal cells for a side-view cyber ninja hero run animation.
+
+Use the cyber ninja idle sheet just shown as the visual identity reference. Preserve the same hero identity: matte black lightweight armor, cyan glowing visor mask, small cyan chest light, short dark scarf kept close, compact neon cyan energy wakizashi, dark boots, athletic slim silhouette, clean pixel-art game sprite style. Only change the running pose.
+
+Animation frames, read left-to-right across rows:
+1. run contact pose, front foot planted, body leaning forward slightly;
+2. passing pose, rear leg swings through, arms compact;
+3. push-off pose, back foot drives off the ground, scarf trails close to body;
+4. opposite contact pose, other foot planted on the same baseline;
+5. opposite passing pose, body height still matching idle scale;
+6. opposite push-off pose, ready to loop back to frame 1.
+
+Body consistency rules: same character proportions and costume markers as the idle sheet, same approximate body height as idle, stable feet/bottom anchor line for grounded frames, consistent body scale across all six cells. Keep the weapon close to the body. No detached slash arc, no projectile, no hit effect, no muzzle flash, no detached dust cloud, no large speed streaks.
+
+Containment rules: exactly 2 rows and 3 columns, no borders, no grid lines, no labels. Keep the full body centered in each cell, inside the central safe area with generous magenta margin on all four sides. No limb, blade tip, scarf, glow, or tiny effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

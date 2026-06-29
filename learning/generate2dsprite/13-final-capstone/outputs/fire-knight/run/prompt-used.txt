@@ -1,0 +1,11 @@
+Create a 2x3 sprite sheet with exactly 6 equal cells for a side-view fire knight hero run body animation.
+
+Subject identity: the same side-view fantasy fire knight hero from the idle sheet, clean pixel fantasy style for a 2D action game. Full body visible. Dark charcoal plate armor with red-orange heated edges, glowing ember chest core, compact horned knight helmet with a small controlled flame plume, short dark red scarf or cape strip, armored boots, and a short flame-forged sword kept close to the body. Athletic heroic proportions, readable silhouette, battle-ready running form.
+
+Animation frames: a 6-frame grounded run loop, read left-to-right across each row, then continue on the next row: contact, recoil, passing, high stride, second contact, recovery back to loop. Legs and arms move clearly, body leans slightly forward, scarf reacts subtly, helmet flame stays compact.
+
+Style: clean pixel fantasy side-view hero sprite, polished 2D game sprite, crisp readable silhouette, controlled red-orange fire accents, stable character identity across all frames.
+
+Containment and consistency rules: exactly 2 rows and 3 columns, no borders, no grid lines, no labels. Same character identity, same body height as idle, same body scale, same bounding box, stable feet/bottom anchor line in every cell. Keep the full body centered in each cell inside the central safe area, with generous magenta margin on all four sides. Sword, scarf, and flame plume must stay close to the body and inside each cell. No detached slash arc, no projectile, no impact burst, no large dust, no detached running dust, no wide weapon trail. No limb, weapon, cape, flame, glow, or effect may cross any cell edge.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture. No text, no UI, no watermark.

@@ -1,0 +1,5 @@
+Create one clean HD 2D RPG top-down map prop asset: a large forest shrine torii gate. Single asset only, not a sprite sheet, not a square prop pack. Subject: a large Japanese-style torii gate for a forest shrine RPG map, aged vermilion wood, dark weathered roof cap, subtle moss on the base stones, tied paper shide charms and small rope details, readable silhouette for map placement. Style: clean HD hand-painted RPG map asset style, not pixel art, polished readable shape, suitable for a top-down 3/4 RPG forest shrine map. Full object visible, centered composition, generous margin on all sides.
+
+Containment rules: one complete torii gate only, no duplicate variants, no labels, no text, no UI, no watermark. The entire gate must stay fully inside the image with generous margin. Do not include ground plane, floor tiles, path, shadows, extra trees, buildings, characters, or other map objects. Keep the prop readable as a collision-bearing large map object.
+
+Background: 100% solid flat #FF00FF magenta, perfectly uniform, no gradients, no floor plane, no shadows, no texture.
